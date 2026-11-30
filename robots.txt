@@ -1,0 +1,4 @@
+# Pre-launch. The name is not picked, so nothing should be indexed yet.
+# When the name lands, delete the Disallow line and the noindex meta tag in index.html.
+User-agent: *
+Disallow: /
