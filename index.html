@@ -12,6 +12,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<style>
+.option{margin-top:clamp(44px,6vw,72px);padding-top:clamp(24px,3vw,36px);border-top:1px solid rgba(242,235,217,.32);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.option-head{margin:10px 0 12px;font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(30px,4.6vw,58px);line-height:1;letter-spacing:-.02em}
+.option-sub{margin:0;max-width:52ch;font-size:clamp(15px,1.4vw,18px);line-height:1.55;color:rgba(242,235,217,.9)}
+.option .btn{background:var(--cream);border-color:var(--cream);color:var(--ink);white-space:nowrap}
+.option .btn:hover{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+@media (max-width:700px){.option{grid-template-columns:1fr;align-items:start}}
+</style>
 </head>
 <body>
 <a class="skip" href="#work">Skip to the work</a>
@@ -176,7 +184,7 @@
         <li><span class="rail-dot"></span><span class="rail-when">Next</span><span class="rail-what">A lease for the 2027 season</span></li>
         <li><span class="rail-dot"></span><span class="rail-when">Later</span><span class="rail-what">First sales, then research money</span></li>
       </ol>
-      <p class="stamp">Updated 1 December 2026</p>
+      <p class="stamp">Updated 17 December 2026</p>
     </div>
   </section>
 
@@ -186,6 +194,15 @@
       <h2 class="cta-head">Own ground<br>in the valley?</h2>
       <p class="cta-sub">If you have fields sitting idle, or a lease coming up, write. A person answers this address, not a form.</p>
       <a class="cta-mail" href="mailto:hello@steelandsoilfarm.com">hello@steelandsoilfarm.com</a>
+
+      <div class="option">
+        <div>
+          <p class="kicker kicker-light">Also on the ground</p>
+          <h3 class="option-head">A house on a slice.</h3>
+          <p class="option-sub">Some ground near town wants a house more than a crop. GRIDWORKS builds factory-made houses by robot in days. If you have a lot, or a few acres to spare, ask about it in the same email.</p>
+        </div>
+        <a class="btn" href="mailto:hello@steelandsoilfarm.com?subject=GRIDWORKS%20on%20my%20ground">Ask about GRIDWORKS</a>
+      </div>
     </div>
   </section>
 
@@ -194,7 +211,7 @@
 <footer class="foot">
   <div class="wrap foot-inner">
     <p class="foot-mark">Steel <span>&amp;</span> Soil</p>
-    <p class="foot-meta">Mahoning County, Ohio<br>Site updated 1 December 2026</p>
+    <p class="foot-meta">Mahoning County, Ohio<br>Site updated 17 December 2026</p>
     <p class="foot-meta">No analytics, no cookies, no trackers.<br>County figures: USDA NASS, 2022 Census of Agriculture.</p>
   </div>
 </footer>
