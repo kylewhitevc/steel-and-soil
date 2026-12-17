@@ -16,6 +16,10 @@ No acreage, yields, partners, grant awards, or testimonials. The only figures on
 are the county's, and the page credits them to the USDA 2022 Census of Agriculture in the
 same block.
 
+## House option
+
+The contact band carries one extra block, "A house on a slice." It offers GRIDWORKS, a factory-made house built by robots, as an option for owners of a lot or a few acres near town. It adds no acreage, partner, or award claim. The farm pitch stays first. The block is styled by a small `<style>` tag in `index.html`.
+
 ## Search
 
 The site ships with `noindex` and a `robots.txt` disallow while the venture settles its
